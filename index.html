@@ -239,7 +239,7 @@ footer.site p+p{margin-top:.5rem}
 
    The deals below are the latest deals on The Grand Family Bargain
    page as rebuilt on Tue 15 Dec 2026: the snapshot gathered on
-   Tue 15 Dec 2026 at 3:56pm (64 deals across all nine shops after the 1 Jan 7:19am refresh: removed 17 expired, added 0).
+   Tue 15 Dec 2026 at 3:56pm (56 deals across all nine shops after the 2 Jan 7:19am refresh: removed 8 expired or stale, added 0).
    Supermarket offers pages are bot-protected and have no
    free public feed a browser page can read, so this file cannot
    re-gather prices on its own: to update it, replace the DEALS
@@ -249,7 +249,7 @@ footer.site p+p{margin-top:.5rem}
    s=saving text n=note c=category e=ends (YYYY-MM-DD) u=source URL
    sn=source name img=photo URL (null when the source has none)
    ================================================================ */
-var SNAPSHOT_LABEL = "Fri 1 Jan 2027, 7:19am";
+var SNAPSHOT_LABEL = "Sat 2 Jan 2027, 7:19am";
 var DEALS = [
 {"r":"home-bargains","t":"REN Clean Skincare Face Brightening Dark Circle Eye Cream 15ml","p":1199,"w":4900,"s":"-75%","n":"Weekly Starbuys","c":"Health & Beauty","e":null,"u":"https://home.bargains/product/7ee5b2ad-bab9-4b4a-aae6-2aaa67e140e6/ren-clean-skincare-face-brightening-dark-circle-eye-cream-15ml","sn":"Home Bargains","img":"https://media.home.bargains/product-images/b/3/d/f/b3df393a4eedf40d16a807330b5ea02a5bf39217.png?x=676&y=676&fit=cover"},
 {"r":"home-bargains","t":"Prestige Nadiya Black Round Aluminium Non-Stick Frying Pan Set","p":2499,"w":8499,"s":"-70%","n":"Weekly Starbuys","c":"Home & Garden","e":null,"u":"https://www.homebargains.co.uk/product/fef6f1ff-5bc4-40bf-a36f-945a67ad8610/rare-beauty-soft-pinch-tinted-lip-oil-3ml-affection","sn":"Home Bargains","img":null},
@@ -265,11 +265,8 @@ var DEALS = [
 {"r":"sainsburys","t":"Pringles 165g Original Sharing Crisps","p":150,"w":250,"s":"Nectar Price","n":"With Nectar","c":"Food & Drink","e":null,"u":"https://www.sainsburys.co.uk/gol-ui/offers/nectar-prices?pageNumber=2","sn":"Sainsbury's","img":null},
 {"r":"sainsburys","t":"After Eight Dark Mint Chocolate Box 300g","p":250,"w":400,"s":"Nectar Price","n":"With Nectar","c":"Seasonal","e":null,"u":"https://www.sainsburys.co.uk/gol-ui/offers/nectar-prices?pageNumber=2","sn":"Sainsbury's","img":null},
 {"r":"sainsburys","t":"Mutti Finely Chopped Tomatoes 400g","p":100,"w":160,"s":"Nectar Price","n":"With Nectar","c":"Food & Drink","e":null,"u":"https://www.sainsburys.co.uk/gol-ui/offers/nectar-prices?pageNumber=2","sn":"Sainsbury's","img":null},
-{"r":"sainsburys","t":"Bolney Classic Cuvee NV Brut","p":2000,"w":3200,"s":null,"n":"75cl; Nectar card likely needed","c":"Food & Drink","e":"2027-01-01","u":"https://mywine.dev/sainsburys/","sn":"mywine.dev","img":null},
-{"r":"sainsburys","t":"Cockburn's Aged 10 Years Tawny Port","p":1600,"w":2550,"s":null,"n":"75cl; Nectar card likely needed","c":"Food & Drink","e":"2027-01-01","u":"https://mywine.dev/sainsburys/","sn":"mywine.dev","img":null},
 {"r":"sainsburys","t":"Pepsi Max No Sugar Cola Cans 24x330ml","p":800,"w":1250,"s":"Nectar Price","n":"With Nectar","c":"Food & Drink","e":null,"u":"https://www.sainsburys.co.uk/gol-ui/offers/nectar-prices?pageNumber=2","sn":"Sainsbury's","img":null},
 {"r":"sainsburys","t":"Plenty 2 x Ultrasorb Kitchen Rolls","p":325,"w":500,"s":"Nectar Price","n":"With Nectar","c":"Household","e":null,"u":"https://www.sainsburys.co.uk/gol-ui/offers/nectar-prices?pageNumber=2","sn":"Sainsbury's","img":null},
-{"r":"sainsburys","t":"Taylor's 10 Year Old Tawny Port","p":2000,"w":3000,"s":null,"n":"75cl; Nectar card likely needed","c":"Food & Drink","e":"2027-01-01","u":"https://mywine.dev/sainsburys/","sn":"mywine.dev","img":null},
 {"r":"asda","t":"Galaxy Instant Hot Chocolate 370g","p":275,"w":398,"s":"Rollback","n":null,"c":"Food & Drink","e":null,"u":"https://www.asda.com/groceries/product/hot-chocolate/galaxy-instant-hot-chocolate/7174848","sn":"Asda","img":null},
 {"r":"home-bargains","t":"Mugler Alien EDP 30ml - Refillable","p":3999,"w":5600,"s":"-28%","n":"Weekly Starbuys","c":"Health & Beauty","e":null,"u":"https://www.homebargains.co.uk/product/fef6f1ff-5bc4-40bf-a36f-945a67ad8610/rare-beauty-soft-pinch-tinted-lip-oil-3ml-affection","sn":"Home Bargains","img":null},
 {"r":"home-bargains","t":"Walnut Whip Milk Chocolate 30g Multipack of 6","p":299,"w":400,"s":"-25%","n":"Weekly Starbuys","c":"Food & Drink","e":null,"u":"https://home.bargains/product/ff51e317-c49e-4bd9-aadd-60c96797104a/walnut-whip-milk-chocolate-30g-multipack-of-6","sn":"Home Bargains","img":"https://media.home.bargains/product-images/8/3/a/9/83a9383d7fdcb4aea0f75342d8a6de211f8a6e2a.png?x=676&y=676&fit=cover"},
@@ -298,12 +295,7 @@ var DEALS = [
 {"r":"farmfoods","t":"Seara frozen chicken breast or mini fillets 2.5kg","p":999,"w":null,"s":"Any 2 for £18","n":null,"c":"Food & Drink","e":null,"u":"https://skintdad.co.uk/farmfoods-offers-vouchers/","sn":"Skint Dad","img":null},
 {"r":"farmfoods","t":"Toilet tissue or kitchen roll, any 3 packs","p":1400,"w":null,"s":"3 for £14 or 6 for £22","n":"Mix and match","c":"Household","e":null,"u":"https://skintdad.co.uk/farmfoods-offers-vouchers/","sn":"Skint Dad","img":null},
 {"r":"farmfoods","t":"Whiskas dry cat food 3.8kg","p":999,"w":null,"s":"2 for £18","n":null,"c":"Other","e":null,"u":"https://skintdad.co.uk/farmfoods-offers-vouchers/","sn":"Skint Dad","img":null},
-{"r":"tesco","t":"Border Classic Sharing Pack Biscuits 400g","p":350,"w":null,"s":"Clubcard Price","n":"With Clubcard","c":"Food & Drink","e":null,"u":"https://www.hotukdeals.com/deals/border-classic-sharing-pack-biscuits-400g-clubcard-price-5060462","sn":"Hotukdeals","img":null},
-{"r":"tesco","t":"Cathedral City Mild/Mature/Extra Mature/Lighter Cheddar Cheese 550g","p":375,"w":null,"s":"Clubcard Price","n":"With Clubcard","c":"Food & Drink","e":null,"u":"https://www.hotukdeals.com/deals/cathedral-city-mildmatureextra-maturelighter-cheddar-cheese-550g-clubcard-5061589","sn":"Hotukdeals","img":null},
-{"r":"tesco","t":"Pilgrims Choice Extra Mature/Mature Cheddar Cheese 350g","p":275,"w":null,"s":"Clubcard Price","n":"With Clubcard","c":"Food & Drink","e":null,"u":"https://www.hotukdeals.com/deals/pilgrims-choice-extra-maturemature-cheddar-cheese-350g-clubcard-5061219","sn":"Hotukdeals","img":null},
 {"r":"tesco","t":"Quality Street gift tin 700g","p":795,"w":null,"s":"Clubcard Price","n":"With Clubcard","c":"Seasonal","e":"2027-01-04","u":"https://moneysavvyuk.com/christmas-deals-this-week-uk/","sn":"MoneySavvyUK","img":null},
-{"r":"bm","t":"Cadbury Milk Tray 445g","p":450,"w":null,"s":null,"n":"In-store only (spotted Llanishen)","c":"Food & Drink","e":null,"u":"https://www.hotukdeals.com/deals/cadburys-milk-tray-445g-at-bm-5059409","sn":"Hotukdeals","img":null},
-{"r":"bm","t":"Cadbury Smash Chocolate Buttons Bauble 90g","p":99,"w":null,"s":null,"n":"In-store only (spotted Sefton)","c":"Seasonal","e":null,"u":"https://www.hotukdeals.com/deals/cadburys-smash-chocolate-buttons-bauble-90g-at-b-m-sefton-5061235?utm_campaign=o_2026-12-12_15:54:00&utm_medium=social&utm_source=facebook","sn":"Hotukdeals","img":null},
 {"r":"bm","t":"Custard Cream Candle","p":400,"w":null,"s":null,"n":"New in store this week","c":"Home & Garden","e":null,"u":"https://www.foodbevg.com/GB/Leicestershire/232711433254982/B%26M-Stores","sn":"FoodBevg (B&M store posts)","img":null},
 {"r":"bm","t":"FaceFacts Matcha Club Hydrocolloid Blemish Patches","p":99,"w":null,"s":null,"n":"New in store this week","c":"Health & Beauty","e":null,"u":"https://www.foodbevg.com/GB/Leicestershire/232711433254982/B%26M-Stores","sn":"FoodBevg (B&M store posts)","img":null},
 {"r":"bm","t":"I Love You Framed Canvas","p":700,"w":null,"s":null,"n":"New in store this week","c":"Home & Garden","e":null,"u":"https://www.foodbevg.com/GB/Leicestershire/232711433254982/B%26M-Stores","sn":"FoodBevg (B&M store posts)","img":null},
